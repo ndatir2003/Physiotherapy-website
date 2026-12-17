@@ -1,13 +1,6 @@
 # MotionCare Physiotherapy Website
 Three-page responsive website (Home, About, Contact) built with React, React Router, Vite and CSS.
 
-## Run in VS Code
-1. Install Node.js (LTS) from https://nodejs.org
-2. Unzip, then open the `physio-website` folder in VS Code.
-3. Open the terminal (Ctrl + `) and run:
-
-       npm install
-       npm run dev
 
 ## Folder structure
 - src/components : reusable parts (Navbar, Footer, Cards, Section, ContactForm)
